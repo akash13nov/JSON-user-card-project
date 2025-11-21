@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+main {
+  width: 100%;
+  padding: 20px;
+  background-image: url("https://images.unsplash.com/photo-1664298435744-2aaf71024dbe?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-position: center top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+
+.user-card {
+  width: 353px;
+  min-height: 410px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #d5cde5;
+  box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.user-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.fullname {
+  margin: 5px 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.profession {
+  margin: 0;
+  color: crimson;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.description {
+  margin: 15px 0;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.tags {
+  margin-top: 15px;
+}
+
+.tags span {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #eee;
+  border-radius: 20px;
+  margin: 5px;
+  font-size: 13px;
+  color: #333;
+}
